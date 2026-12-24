@@ -1,0 +1,42 @@
+experiences:
+  - place: "ZenteiQ.ai"
+    time: "Jan 2026 – Present"
+    title: "Associate AI Engineer"
+    subtitle: "Applied AI workflows, backend service architecture, retrieval pipelines, and event-driven ingestion."
+    category: "work"
+
+  - place: "Chess Club, IIITT"
+    time: "2024 – 2025"
+    title: "Coordinator & Inter-IIIT Captain"
+    subtitle: "Led the institute team to 4th place out of 21 participating IIITs; organized campus tournaments including the Amity Cup."
+    category: "club"
+
+  - place: "Football Club, IIITT"
+    time: "2024 – 2025"
+    title: "Club Coordinator"
+    subtitle: "Coordinated campus football sessions, team selection, and inter-year tournaments, and took the institute squad to Inter-IIIT."
+    category: "club"
+
+  - place: "Coding Pro"
+    time: "Jun 2024 – Aug 2024"
+    title: "Artificial Intelligence Intern"
+    subtitle: "Worked on an AI-assisted coding tool for bug detection and contextual guidance."
+    category: "work"
+
+  - place: "IIIT Tiruchirappalli"
+    time: "2022 – 2026"
+    title: "B.Tech. in Electronics and Communication Engineering"
+    subtitle: "8.9 CGPA"
+    category: "school"
+
+  - place: "S. M. Patel Junior College, Gondia"
+    time: "2020 – 2022"
+    title: "Higher Secondary"
+    subtitle: "12th: 89%"
+    category: "school"
+
+  - place: "Podar International School, Gondia"
+    time: "2020"
+    title: "Secondary School"
+    subtitle: "10th: 91.4%"
+    category: "school"

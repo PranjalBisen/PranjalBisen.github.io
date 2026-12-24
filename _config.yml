@@ -1,0 +1,16 @@
+source:      .
+destination: ./_site
+includes:    ./_includes
+
+# Keep empty for PranjalBisen.github.io and future custom domain pranjalbisen.com
+baseurl: ""
+url: "https://pranjalbisen.github.io"
+
+# Exclude non-site files from builds
+exclude:
+  - README.md
+  - .gitignore
+
+collections:
+  projects:
+    output: false

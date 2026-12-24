@@ -1,0 +1,148 @@
+---
+layout: default
+title: Home
+---
+<!-- ========== BIO ========== -->
+<div class="docs-section" id="bio">
+  <h4>Bio</h4>
+  <p>
+    I work on applied AI, backend systems, and the infrastructure that connects them. At ZenteiQ, I build and scale AI workflows and backend services across internal platforms, spanning stateful agentic orchestration, document retrieval over vector stores, service architecture, and event-driven data ingestion. Alongside engineering work, I have stepped in to coordinate and temporarily lead a 5 to 7 member engineering team through a transition period.
+  </p>
+
+  <p>
+    My work sits between AI systems and backend engineering, focused on how architectural decisions around orchestration, service boundaries, messaging, and storage hold up under real constraints like concurrency, latency, and partial failures. Outside of work, I build low-level systems and algorithmic tools in Go and C++ to see how databases, network protocols, and infrastructure behave underneath their abstractions. I joined ZenteiQ in January 2026 after completing a B.Tech. in Electronics and Communication Engineering at IIIT Tiruchirappalli (8.9 CGPA), and previously interned at Coding Pro on an AI-assisted coding tool.
+  </p>
+
+  <p>
+    Currently, I am exploring inference systems, distributed systems internals, and polyglot Go and Python service architectures. Away from code, I play chess, table tennis, cricket, and football, and I enjoy ricing my system and terminal setup.
+  </p>
+</div>
+
+<!-- ========== FOCUS AREAS ========== -->
+<div class="docs-section" id="focus">
+  <h4>Focus Areas</h4>
+  <ul class="editorial-list">
+    <li>
+      <b>AI systems and agentic workflows.</b> I build stateful, multi-step LLM applications using graph-based orchestration, persistent memory and checkpointing, human-in-the-loop controls, and hybrid retrieval over vector stores like Milvus. I am interested in agent architectures, evaluation pipelines, and how retrieval, orchestration, and inference choices affect reliability and latency at scale.
+    </li>
+    <li>
+      <b>Backend architecture and event-driven systems.</b> I design and maintain backend services in Python and Go, working across API design, PostgreSQL data modeling, caching, and Kafka-based ingestion pipelines that handle batching, partial failures, and poison-message recovery. I care about clean service design and systems that stay predictable under load.
+    </li>
+    <li>
+      <b>System design, scaling, and internals.</b> I build, benchmark, and observe how backend and data systems behave under hard resource limits, from connection pooling and concurrency models to throughput and memory profiling. I implement storage engines and network protocols from scratch to understand how production systems work under the hood.
+    </li>
+    <li>
+      <b>Infrastructure and ML operations.</b> I work with Docker, Kubernetes, Helm, and Kubeflow Pipelines to containerize, deploy, and run backend and ML workloads. I am interested in the infrastructure layer that bridges backend services, model serving, and reproducible deployment.
+    </li>
+    <li>
+      <b>Algorithms and data structures.</b> I enjoy translating classical algorithms and data structures (tries, BSTs, Bloom filters, shortest-path, and network flow algorithms) into working programs and simulators, and I actively follow competitive programming.
+    </li>
+  </ul>
+</div>
+
+<!-- ========== PROJECTS ========== -->
+<div class="docs-section" id="projects">
+  <h4>Projects</h4>
+
+  <div class="projects-grid">
+    {% assign selected_projects = site.data.projects.projects | where: "selected", "y" %}
+    {% for project in selected_projects %}
+      <a class="project-card" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">
+        <div class="project-thumbnail">
+          <img src="{{ project.thumbnail | prepend: site.baseurl }}" alt="{{ project.title }}" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <div class="project-title">{{ project.title }}</div>
+          <p class="project-description">{{ project.description }}</p>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+
+  <div class="projects-grid projects-more" id="projects-more" hidden>
+    {% assign other_projects = site.data.projects.projects | where: "selected", "n" %}
+    {% for project in other_projects %}
+      <a class="project-card" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">
+        <div class="project-thumbnail">
+          <img src="{{ project.thumbnail | prepend: site.baseurl }}" alt="{{ project.title }}" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <div class="project-title">{{ project.title }}</div>
+          <p class="project-description">{{ project.description }}</p>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+
+  <div class="projects-toggle-wrap">
+    <button type="button" class="projects-toggle-btn" id="projects-toggle" aria-expanded="false" aria-controls="projects-more">
+      Show all 12 projects &darr;
+    </button>
+  </div>
+</div>
+
+<!-- ========== EDUCATION, RECOGNITION & SKILLS ========== -->
+<div class="docs-section" id="skills">
+  <h4>Education, Recognition &amp; Skills</h4>
+
+  <ul class="editorial-list">
+    <li>
+      <b>Education:</b> B.Tech. in Electronics and Communication Engineering, IIIT Tiruchirappalli (<span class="mono">2022–2026</span>, CGPA 8.9).
+    </li>
+    <li>
+      <b>Competitive Programming:</b> 1,600+ problems solved across platforms &middot; LeetCode Knight (1,868, Top 5.87%) &middot; Codeforces Specialist (1,420) &middot; CodeChef 3&#9733; (Peak 1,812).
+    </li>
+    <li>
+      <b>Academic Honors:</b> NPTEL Top 1% in <a href="https://nptel.ac.in/courses/106106146?tab=stats&toppers_all=1" target="_blank" rel="noopener noreferrer"><i>Privacy and Security in Online Social Media</i></a>, IIIT Hyderabad &middot; NPTEL Top 5% in <a href="https://nptel.ac.in/courses/106105166?tab=stats&term=noc25-cs147&toppers_all=1#toppers" target="_blank" rel="noopener noreferrer"><i>Introduction to Internet of Things</i></a>, IIT Kharagpur (among 50,282 certified candidates).
+    </li>
+  </ul>
+
+  <div class="skills-block">
+    <p><b>Languages:</b> Python, Go, C++, SQL</p>
+    <p><b>AI &amp; ML:</b> LangChain, LangGraph, RAG, Embeddings, MCP, PyTorch, DeepEval, LangSmith</p>
+    <p><b>Backend &amp; Data:</b> FastAPI, Apache Kafka, Redis, PostgreSQL, Milvus, MongoDB, MinIO, SQLAlchemy, Alembic</p>
+    <p><b>Infra &amp; Tooling:</b> Docker, Kubernetes, Helm, Kubeflow Pipelines, k6</p>
+  </div>
+</div>
+
+<!-- ========== VITÆ ========== -->
+<div class="docs-section" id="vitae">
+  <h4>Vitæ</h4>
+
+  <!-- Uncomment once your CV PDF is placed at assets/cv/cv_web.pdf
+  <p>Full Resume in <a href="{{ site.data.main_info.cv | prepend: site.baseurl }}" target="_blank" rel="noopener noreferrer">PDF</a>.</p>
+  -->
+
+  <!-- The Timeline -->
+  <ul class="timeline">
+    {% for exp in site.data.experience.experiences %}
+    {% assign side_index = forloop.index0 | modulo: 2 %}
+    <li>
+      {% if side_index == 0 %}
+      <div class="direction-l">
+      {% else %}
+      <div class="direction-r">
+      {% endif %}
+        <div class="flag-wrapper">
+          <span class="flag">{{ exp.place }}</span>
+          {% if exp.time and exp.time != "" %}
+          <span class="time-wrapper"><span class="time">{{ exp.time }}</span></span>
+          {% endif %}
+        </div>
+        <div class="desc"><b>{{ exp.title }}</b>{% if exp.subtitle and exp.subtitle != "" %} <br/> {{ exp.subtitle }}{% endif %}</div>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<!-- ========== BEYOND CODE ========== -->
+<div class="docs-section" id="beyond">
+  <h4>Beyond Code</h4>
+  <p>
+    Outside of engineering, chess has been a steady part of my routine. Online, I mostly play rapid and puzzles on Lichess, peaking at 1,928 in Rapid, 1,654 in Blitz, and 2,081 in Puzzles.
+  </p>
+  <p>
+    I also spend a lot of time on the field and around indoor sports. Before college, I played cricket and football at the district level; at IIITT, my batch won the Amity Cup cricket championship in our third year, and I picked up a gold medal in table tennis. When I am at my desk off the clock, I usually end up tinkering with and ricing my terminal and system setup.
+  </p>
+</div>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Basic Page Needs
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <meta charset="utf-8">
+  <title>{{ site.data.main_info.name }} | {{ page.title }}</title>
+  <meta name="description" content="Pranjal Bisen — AI Systems &amp; Backend Engineering. Building stateful agentic workflows, distributed retrieval pipelines, and backend systems in Python, Go, and C++.">
+  <meta name="author" content="{{ site.data.main_info.name }}">
+  <meta property="og:title" content="Pranjal Bisen — AI Systems &amp; Backend Engineering" />
+  <meta property="og:description" content="AI systems, backend architecture, and low-level systems projects in Python, Go, and C++." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/" />
+  <meta property="og:site_name" content="{{ site.data.main_info.name }}" />
+  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}{{ site.data.main_info.profile_pic }}" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pranjal Bisen — AI Systems &amp; Backend Engineering" />
+  <meta name="twitter:description" content="AI systems, backend architecture, and low-level systems projects in Python, Go, and C++." />
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}{{ site.data.main_info.profile_pic }}" />
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/" />
+
+  <!-- Mobile Specific Metas
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- FONT
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="stylesheet" href="{{ "/libs/external/skeleton/normalize.css" | prepend: site.baseurl }}">
+  <link rel="stylesheet" href="{{ "/libs/external/skeleton/skeleton.css" | prepend: site.baseurl }}">
+  <link rel="stylesheet" href="{{ "/libs/external/timeline.css" | prepend: site.baseurl }}">
+  <link rel="stylesheet" href="{{ "/libs/custom/my_css.css" | prepend: site.baseurl }}">
+
+  <!-- Scripts
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <script src="{{ "/libs/external/jquery-3.1.1.min.js" | prepend: site.baseurl }}"></script>
+  <script src="{{ "/libs/custom/my_js.js" | prepend: site.baseurl }}"></script>
+
+  <!-- Favicon
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <link rel="icon" type="image/svg+xml" href="{{ "/assets/favicon.svg" | prepend: site.baseurl }}">
+
+</head>
+<body>
+
+  <!-- Primary Page Layout
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <div class="container">
+
+    <section class="header">
+      <div class="row header-row">
+        <div class="three columns header-photo">
+          <!-- Place your headshot at assets/profile-pics/profile.jpg -->
+          <a href="{{ site.baseurl }}/">
+            <img class="profile-pic u-max-full-width" src="{{ site.data.main_info.profile_pic | prepend: site.baseurl }}" alt="{{ site.data.main_info.name }}">
+          </a>
+        </div>
+        <div class="nine columns main-description">
+          <h1>{{ site.data.main_info.name }}</h1>
+          <p class="subtitle">{{ site.data.main_info.title }}</p>
+          <p class="email">{{ site.data.main_info.email }}</p>
+          <div class="profile-links">
+            <a href="{{ site.data.main_info.github }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              {% include icons/github.svg %}
+            </a>
+            <a href="{{ site.data.main_info.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              {% include icons/linkedin.svg %}
+            </a>
+            <a href="{{ site.data.main_info.leetcode }}" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" title="LeetCode">
+              {% include icons/leetcode.svg %}
+            </a>
+            <a href="{{ site.data.main_info.codeforces }}" target="_blank" rel="noopener noreferrer" aria-label="Codeforces" title="Codeforces">
+              {% include icons/codeforces.svg %}
+            </a>
+            <a href="{{ site.data.main_info.codechef }}" target="_blank" rel="noopener noreferrer" aria-label="CodeChef" title="CodeChef">
+              {% include icons/codechef.svg %}
+            </a>
+            <!-- Uncomment once your CV PDF is placed at assets/cv/cv_web.pdf
+            <a href="{{ site.data.main_info.cv | prepend: site.baseurl }}" target="_blank" rel="noopener noreferrer" class="cv-text-link">Resume / CV</a>
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="navbar-spacer"></div>
+    <nav class="navbar" aria-label="Primary">
+      <div class="container">
+        <ul class="navbar-list">
+          <li class="navbar-item"><a class="navbar-link" href="{{ "/#bio" | prepend: site.baseurl }}">Bio</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ "/#focus" | prepend: site.baseurl }}">Focus Areas</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ "/#projects" | prepend: site.baseurl }}">Projects</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ "/#skills" | prepend: site.baseurl }}">Recognition &amp; Skills</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ "/#vitae" | prepend: site.baseurl }}">Vitæ</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ "/#beyond" | prepend: site.baseurl }}">Beyond Code</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    {{ content }}
+
+    <footer class="footer">
+      <div class="footer-row">
+        <div class="footer-meta">
+          <span>{{ site.data.main_info.name }}</span>
+          <span class="link-sep" aria-hidden="true">&middot;</span>
+          <span class="mono">{{ site.data.main_info.email }}</span>
+        </div>
+        <div class="footer-links">
+          <a href="{{ site.data.main_info.github }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            {% include icons/github.svg %}
+          </a>
+          <a href="{{ site.data.main_info.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            {% include icons/linkedin.svg %}
+          </a>
+          <a href="{{ site.data.main_info.leetcode }}" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" title="LeetCode">
+            {% include icons/leetcode.svg %}
+          </a>
+          <a href="{{ site.data.main_info.codeforces }}" target="_blank" rel="noopener noreferrer" aria-label="Codeforces" title="Codeforces">
+            {% include icons/codeforces.svg %}
+          </a>
+          <a href="{{ site.data.main_info.codechef }}" target="_blank" rel="noopener noreferrer" aria-label="CodeChef" title="CodeChef">
+            {% include icons/codechef.svg %}
+          </a>
+        </div>
+      </div>
+      <p class="footer-credit">
+        Website design adapted from <a href="https://github.com/msaveski/www_personal" target="_blank" rel="noopener noreferrer">Martin Saveski's template</a>.
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Google Analytics -->
+  {% include google_analytics.html %}
+
+<!-- End Document
+  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+</body>
+</html>

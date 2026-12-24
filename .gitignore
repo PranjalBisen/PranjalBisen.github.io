@@ -1,0 +1,6 @@
+.DS_Store
+**/.DS_Store
+.jekyll-cache/
+.sass-cache/
+_site/
+_snap_md5.txt
